@@ -1,0 +1,20 @@
+{
+  "name": "pytest_mpl",
+  "package": "pytest-mpl",
+  "version": "1.0.0",
+  "title": "مكتبة pytest_mpl — مكتبة pytest_mpl للغة APL للغة APL",
+  "description": "مكتبة pytest_mpl للغة APL. كلمات عربية للغة APL تلف حزمة pytest_mpl.",
+  "entry": "pytest_mpl_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytest-mpl"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytest_mpl"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_mpl"
+}
